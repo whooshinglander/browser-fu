@@ -1,6 +1,6 @@
 ---
 name: Browser Fu
-description: "Browser automation done right. Overrides default browser behavior with snapshot-first methodology and API discovery. Use when: agent struggles with browser automation, 'browser not working', 'can't click', 'flaky UI', 'DOM not exposed', 'Gmail automation', 'scrape website', 'browser keeps failing', 'automate this website', 'find data on this page', 'web scraping'. Fixes the #1 browser mistake: blind clicking without reading the page first."
+description: "Fixes browser automation failures. Snapshot-first workflow + API discovery behind any website UI. Use when: 'browser not working', 'can't click', 'flaky UI', 'DOM not exposed', 'scrape website', 'browser keeps failing', 'automate this website', 'web scraping', 'element not found'."
 ---
 
 # Browser Fu 🥊
