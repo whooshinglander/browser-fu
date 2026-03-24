@@ -57,6 +57,7 @@ This turns a 2-hour flaky scrape into a 2-minute clean data pull.
 - Keep the same `targetId` across snapshot/act pairs (don't switch tabs accidentally)
 - For complex pages, use `depth` to limit how deep the DOM tree goes
 - `compact: true` reduces token usage on large pages
+- For token-heavy pages where snapshots are too large, pair with predicate-snapshot for ML-ranked element pruning (~95% fewer tokens)
 
 ## When to NOT Use Browser
 
