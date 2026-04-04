@@ -1,0 +1,11 @@
+{
+  "name": "browser-fu",
+  "version": "1.0.3",
+  "description": "Snapshot-first browser automation skill for OpenClaw agents — fixes DOM failures and discovers APIs behind website UIs",
+  "author": "whooshinglander",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/whooshinglander/browser-fu.git"
+  }
+}
